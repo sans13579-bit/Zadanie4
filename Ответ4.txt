@@ -1,0 +1,10 @@
+Console.WriteLine("Введите 2 числа для деления");
+try
+{
+    int a = Convert.ToInt32(Console.ReadLine());
+    int b = Convert.ToInt32(Console.ReadLine());
+    int c = a /b;
+    Console.WriteLine($"Ответ{c}");
+}
+catch (System.FormatException) { Console.WriteLine("Это не число"); }
+catch (System.OverflowException) { Console.WriteLine("Число слишком большое"); }
